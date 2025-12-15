@@ -32,10 +32,3 @@ Karena Memiliki Login Multi User, Maka Ada 2 Aktor (Pengguna) yang terlibat dida
    - Melihat Peserta
    - Melihat Ruangan
    
- #CARA INSTALASI DAN MENJALANKANNYA
- 1. Exstrak Filenya
- 2. Pindahkan file agendarapat ke folder xampp/htdocs/agendarapat
- 3. Jalankan Xampp
- 4. Buka di Browser dan ketik, localhost/agendarapat
- 
- //SELAMAT MENCOBA//
